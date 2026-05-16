@@ -1,0 +1,10 @@
+name: dates-generator
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - tensorflow>=2.15,<2.17
+      - numpy>=1.26
+      - matplotlib>=3.8
